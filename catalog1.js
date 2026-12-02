@@ -1,4 +1,4 @@
-const unitValue = 90;
+const unitValue = 100;
 const extraValue = 10;
 function getResult(quantityText, unitValue, extraValue) {
   if (quantityText.trim() === "") {
