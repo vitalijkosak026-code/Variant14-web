@@ -2,7 +2,7 @@ const catalog = [
     {
       position: 1,
       name: "новый Баскетбол",
-      specs: "Зал Б · 100 минут",
+      specs: "Зал Б · 90 минут",
       description: "Командная игра и работа с мячом",
       image: "./images/item1.png"
     },

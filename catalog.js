@@ -23,7 +23,7 @@ const catalog = [
     {
       position: 1,
       name: "Волейбол",
-      specs: "Зал Б · 100 минут",
+      specs: "Зал Б · 90 минут",
       description: "Командная игра и работа с мячом"
     },
     {
@@ -41,7 +41,7 @@ const catalog = [
 ];
 
 const SelectedName = "Волейбол";
-const unitValue = 100;
+const unitValue = 90;
 let quantityText = "3";
 const extraValue = 10;
 
