@@ -1,9 +1,10 @@
 const catalog = [
     {
       position: 1,
-      name: "Волейбол",
-      specs: "Зал Б · 90 минут",
-      description: "Командная игра и работа с мячом"
+      name: "новый Баскетбол",
+      specs: "Зал Б · 100 минут",
+      description: "Командная игра и работа с мячом",
+      image: "./images/item1.png"
     },
     {
       position: 2,
@@ -42,6 +43,12 @@ function renderCatalog(items) {
     const description = document.createElement("e");
     description.textContent = item.description;
     card.append(title, specs, description);
+    if (item.image) { 
+      const photo = document.createElement("img"); 
+      photo.src = item.image; 
+      photo.alt = item.name; 
+      card.append(photo); 
+    }
     catalogList.append(card);
   }
 
